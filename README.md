@@ -1,126 +1,57 @@
-<!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:7f5af0&height=220&section=header&text=Shreya%20Mhetre&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Production%20LLM%20Systems&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Shreya Mhetre" />
-<div align="center">
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=7F5AF0&center=true&vCenter=true&width=620&lines=I+build+RAG+pipelines+that+cite+their+sources;Multi-agent+workflows+with+LangGraph+%26+CrewAI;Full-stack+AI+products+on+AWS;Shipping+to+enterprise+clients+for+2.5%2B+years" alt="Typing intro" />
-</a>
-<br/>
-<a href="https://www.linkedin.com/in/shreya-mhetre-768a79246"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:shreyamhetre2002@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://x.com/shreyamhetre"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-<a href="https://pypi.org/project/promptdock/"><img src="https://img.shields.io/pypi/v/promptdock?style=for-the-badge&logo=pypi&logoColor=white&label=promptdock&color=7F5AF0" alt="PromptDock on PyPI"/></a>
-<a href="https://shreyamhetre.github.io/my_portfolio"><img src="https://img.shields.io/badge/Portfolio-302B63?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
- 
-</div>
----
- 
-### About me
- 
+![Shreya Mhetre, AI Engineer. RAG and agent systems that cite their sources and ask before they act.](./banner.svg)
+
+I'm an AI Engineer at Equations Work in Pune, with almost 3 years of experience. I build retrieval and agent systems in Python, and the full-stack products around them.
+
+**[LinkedIn](https://www.linkedin.com/in/shreya-mhetre-768a79246)** · **[Portfolio](https://shreyamhetre.github.io/my_portfolio)** · **[Email](mailto:shreyamhetre2002@gmail.com)** · **[PromptDock on PyPI](https://pypi.org/project/promptdock/)**
+
+## BrainBase
+
+**[A company knowledge assistant](https://github.com/shreyamhetre/BrainBase)** that answers from handbooks, Slack, GitLab and uploaded documents.
+
+[![BrainBase answering a time-off question with numbered citations, and pointing out an older Slack thread that conflicts with the handbook](https://raw.githubusercontent.com/shreyamhetre/BrainBase/main/assets/screenshots/chat-cited-answer.png)](https://github.com/shreyamhetre/BrainBase)
+
+- **Finds the right source:** vector and keyword search merged with rank fusion, then a cross-encoder reranker.
+- **Respects permissions:** role filters run inside the search query, so restricted text never reaches the model.
+- **Checks before answering:** an evidence gate tests whether the sources support an answer. If they don't, it says so.
+- **Asks before acting:** GitLab issues and Slack posts go through MCP only after the user confirms.
+
+`Python` `FastAPI` `LangGraph` `PostgreSQL + pgvector` `Next.js` `MCP` `Langfuse`
+
+## PromptDock
+
+**[Version control for LLM prompts](https://github.com/shreyamhetre/PromptDock)**, open source and published on PyPI. Your app asks for a tag, so you can change or roll back a prompt without a redeploy.
+
 ```python
-class ShreyaMhetre:
-    role       = "AI Engineer"
-    location   = "Pune, India"
-    experience = "2.5+ years shipping to enterprise clients & partners"
-    builds     = ["RAG pipelines", "multi-agent workflows", "full-stack AI products"]
-    cloud      = "AWS"
-    currently  = "Making LLM systems reliable, grounded and observable in production"
-    ask_me     = ["RAG", "agentic workflows", "MCP", "prompt versioning & evals"]
+prompt = client.get_prompt("support-bot", tag="prod")
 ```
- 
----
- 
-### Featured projects
- 
-<table>
-<tr>
-<td width="50%" valign="top">
-### [BrainBase](https://github.com/shreyamhetre/BrainBase)
-**A foundation for company-specific AI assistants.**
- 
-- Answers with **citations** from Slack, GitLab & documents
-- **Access rules enforced inside the search query**
-- Verifies sources support an answer *before* writing it
-- Runs **user-confirmed actions** through MCP
-<p>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/MCP-7F5AF0?style=flat-square"/>
-<img src="https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square"/>
-</p>
-</td>
-<td width="50%" valign="top">
-### [PromptDock](https://github.com/shreyamhetre/PromptDock)
-**Version your prompts like code.** Open source.
- 
-- Immutable versions with `dev` / `preprod` / `prod` tags
-- **Eval-gated promotion** + one-click rollback
-- Full audit log
-- SDK · REST API · CLI · Dashboard · MCP server · Docker
-```bash
-pip install promptdock
-```
- 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-#### [AI Research Assistant](https://github.com/shreyamhetre/Ai-research-Assistant)
-Agentic RAG assistant for research papers.
-<br/><sub>CrewAI · LangChain · pgvector</sub>
- 
-</td>
-<td width="50%" valign="top">
-#### [SmartCue](https://github.com/shreyamhetre/SmartCue)
-AI task manager with a custom MCP server, GitHub Issues sync and a calendar.
-<br/><sub>MCP · GitHub API · Calendar</sub>
- 
-</td>
-</tr>
-</table>
----
- 
-### Tech stack
- 
-<table>
-<tr>
-<td align="center" width="25%"><b>GenAI & LLMs</b></td>
-<td>LangChain · LangGraph · CrewAI · RAG · MCP · Prompt Engineering · OpenAI · Gemini · Ollama</td>
-</tr>
-<tr>
-<td align="center"><b>Languages & Web</b></td>
-<td><img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,nodejs,fastapi,flask&theme=dark" /></td>
-</tr>
-<tr>
-<td align="center"><b>Search & Data</b></td>
-<td><img src="https://skillicons.dev/icons?i=postgres&theme=dark" /> &nbsp; pgvector · Neo4j · Semantic Search</td>
-</tr>
-<tr>
-<td align="center"><b>Cloud & DevOps</b></td>
-<td><img src="https://skillicons.dev/icons?i=aws,docker,githubactions,jenkins,nginx,git&theme=dark" /><br/><sub>S3 · Lambda · Glue · SQS · CloudFront</sub></td>
-</tr>
-<tr>
-<td align="center"><b>Computer Vision</b></td>
-<td><img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark" /> &nbsp; YOLOv8 · SAM · Grounding DINO · MediaPipe</td>
-</tr>
-</table>
----
- 
-<div align="center">
-### Let's talk
- 
-Happy to chat about **AI engineering**, **RAG systems** and **agentic workflows**.<br/>
-Reach me on [LinkedIn](https://www.linkedin.com/in/shreya-mhetre-768a79246) or at **shreyamhetre2002@gmail.com**.
- 
-<img src="https://komarev.com/ghpvc/?username=shreyamhetre&color=7f5af0&style=flat-square&label=profile+views" alt="Profile views" />
-</div>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,50:302b63,100:0f0c29&height=120&section=footer" width="100%" />
- 
+
+- **Immutable versions** with movable `dev`, `preprod` and `prod` tags.
+- **Eval gates** block a promotion when its scores are too low or missing. Rollback is never blocked.
+- **Use it your way:** Python library, REST API, CLI, dashboard, MCP server or Docker.
+- **Tested on every push** across Python 3.10 to 3.13 and two Postgres versions.
+
+`Python` `FastAPI` `PostgreSQL` `React` `Docker` `GitHub Actions`
+
+## More projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[AI Research Assistant](https://github.com/shreyamhetre/AI-Research-Assistant)** | Answers questions on research papers with page-level citations, makes quizzes, and compares papers using researcher and critic agents | CrewAI, Flask, pgvector, React, Docker |
+| **[SmartCue](https://github.com/shreyamhetre/SmartCue)** | Turns a chat message into a tracked task, synced with GitHub Issues through custom MCP servers | FastMCP, FastAPI, Gemini, React |
+
+## At work
+
+- Own a content platform serving 30 markets end to end: Next.js, Node.js and AWS, including data pipelines, push notifications and deployments.
+- Built a RAG tool that compares company procedures with federal regulations and suggests fixes.
+
+## Skills
+
+| Area | Tools |
+| --- | --- |
+| **GenAI** | RAG, AI agents, MCP, LLM evaluation, prompt engineering, LangGraph, LangChain, CrewAI, OpenAI, Gemini, Ollama |
+| **Search and data** | PostgreSQL, pgvector, hybrid search, reranking, Neo4j |
+| **Backend and web** | Python, FastAPI, Flask, Node.js, JavaScript, TypeScript, React, Next.js |
+| **Cloud and DevOps** | AWS (EC2, S3, Lambda, SQS, Glue, CloudFront), Docker, GitHub Actions, Azure DevOps, Jenkins, Nginx |
+| **Computer vision** | YOLOv8, SAM, Grounding DINO, MediaPipe, OpenCV |
+
+**Want to talk about RAG, agents or a role?** Email me at [shreyamhetre2002@gmail.com](mailto:shreyamhetre2002@gmail.com).
