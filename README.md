@@ -1,4 +1,4 @@
-![Shreya Mhetre, AI Engineer. RAG and agent systems that cite their sources and ask before they act.](./banner.svg)
+![Shreya Mhetre, AI Engineer. RAG, agents and the products around them.](./banner.svg)
 
 I'm an AI Engineer at Equations Work in Pune, with almost 3 years of experience. I build retrieval and agent systems in Python, and the full-stack products around them.
 
@@ -7,8 +7,6 @@ I'm an AI Engineer at Equations Work in Pune, with almost 3 years of experience.
 ## BrainBase
 
 **[A company knowledge assistant](https://github.com/shreyamhetre/BrainBase)** that answers from handbooks, Slack, GitLab and uploaded documents.
-
-[![BrainBase answering a time-off question with numbered citations, and pointing out an older Slack thread that conflicts with the handbook](https://raw.githubusercontent.com/shreyamhetre/BrainBase/main/assets/screenshots/chat-cited-answer.png)](https://github.com/shreyamhetre/BrainBase)
 
 - **Finds the right source:** vector and keyword search merged with rank fusion, then a cross-encoder reranker.
 - **Respects permissions:** role filters run inside the search query, so restricted text never reaches the model.
